@@ -17,6 +17,7 @@
 | Jogo | O que faz | Versão do jogo | Baixar |
 |---|---|---|---|
 | **A Plague Tale: Requiem** | Materiais, munição, potes e peças de upgrade sempre cheios. Liga no Num 1 e se mantém entre capítulos e saves. | 1.6.0.0 (Steam) | [Trainer A Plague Tale Requiem](https://github.com/spawnix-org/voltra/releases/latest/download/Voltra-Trainer-A-Plague-Tale-Requiem.exe) |
+| **Mortal Kombat 9** | Vida infinita, super barra cheia, inimigo que cai com um golpe, timer congelado e multiplicadores de dano e defesa. Desliga sozinho em partida online. | MK9 by Lauta 1.4.4 (recomp do Xbox 360) | [Trainer Mortal Kombat 9](https://github.com/spawnix-org/voltra/releases/latest/download/Voltra-Trainer-Mortal-Kombat-9.exe) |
 | **This War of Mine** | Vida, mochila e ferramentas infinitas, fabricação instantânea, tempo congelado, velocidade de 0,1x a 10x e golpe fatal. | build 22193501 (Steam) | [Trainer This War of Mine](https://github.com/spawnix-org/voltra/releases/latest/download/Voltra-Trainer-This-War-of-Mine.exe) |
 
 ## Como usar
