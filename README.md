@@ -16,13 +16,13 @@
 
 | Jogo | O que faz | Versão do jogo | Baixar |
 |---|---|---|---|
-| **A Plague Tale: Requiem** | Materiais, munição, potes e peças de upgrade sempre cheios. Liga no F1 e se mantém entre capítulos e saves. | 1.6.0.0 (Steam) | [Trainer A Plague Tale Requiem](https://github.com/spawnix-org/voltra/releases/latest/download/Voltra-Trainer-A-Plague-Tale-Requiem.exe) |
+| **A Plague Tale: Requiem** | Materiais, munição, potes e peças de upgrade sempre cheios. Liga no Num 1 e se mantém entre capítulos e saves. | 1.6.0.0 (Steam) | [Trainer A Plague Tale Requiem](https://github.com/spawnix-org/voltra/releases/latest/download/Voltra-Trainer-A-Plague-Tale-Requiem.exe) |
 | **This War of Mine** | Vida, mochila e ferramentas infinitas, fabricação instantânea, tempo congelado, velocidade de 0,1x a 10x e golpe fatal. | build 22193501 (Steam) | [Trainer This War of Mine](https://github.com/spawnix-org/voltra/releases/latest/download/Voltra-Trainer-This-War-of-Mine.exe) |
 
 ## Como usar
 
 1. Baixe o trainer do seu jogo (tabela acima).
-2. Abra o jogo e depois o trainer. Use as teclas mostradas no painel.
+2. Abra o jogo e depois o trainer. Use as teclas mostradas no painel (teclado numérico, com o Num Lock ligado).
 
 > O Windows ou o antivírus podem avisar sobre o arquivo: trainers mexem na memória do jogo, e isso costuma gerar alarme falso. Se aparecer "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -30,7 +30,7 @@ Use só em jogos single-player. Não use em partidas online.
 
 ## Achou um erro?
 
-Se o trainer der erro, ele mesmo oferece o botão **Enviar para a Spawnix**. Também dá para abrir uma [issue aqui](https://github.com/spawnix-org/voltra/issues) ou pedir um trainer novo.
+Se o trainer der erro, ele mesmo oferece o botão **Enviar relato**, que manda o erro para a Spawnix. Também dá para abrir uma [issue aqui](https://github.com/spawnix-org/voltra/issues) ou pedir um trainer novo.
 
 A Voltra não é afiliada aos estúdios nem às lojas dos jogos. Os nomes dos jogos são marcas dos seus donos.
 
