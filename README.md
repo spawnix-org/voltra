@@ -37,4 +37,4 @@ A Voltra não é afiliada aos estúdios nem às lojas dos jogos. Os nomes dos jo
 
 ---
 
-Feito pela [Spawnix](https://spawnix.org) · Outros projetos: [Trofix](https://github.com/spawnix-org/trofix) (conquistas da Steam) · [Falora](https://github.com/spawnix-org/falora) (traduções PT-BR) · [Rukko](https://github.com/spawnix-org/rukko) (xadrez) · [Ludora](https://github.com/spawnix-org/ludora) (notas de jogos) · [Vértice Invest](https://github.com/spawnix-org/vertice-invest) (investimentos)
+Feito pela [Spawnix](https://spawnix.org) · Outros projetos: [Trofix](https://github.com/spawnix-org/trofix) (conquistas da Steam) · [Falora](https://github.com/spawnix-org/falora) (traduções PT-BR) · [Rukko](https://github.com/spawnix-org/rukko) (xadrez) · [Ludora](https://github.com/spawnix-org/ludora) (notas de jogos) · [Preza](https://github.com/spawnix-org/preza) (promoções da Steam) · [Vértice Invest](https://github.com/spawnix-org/vertice-invest) (investimentos)
